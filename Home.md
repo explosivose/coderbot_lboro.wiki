@@ -1,26 +1,9 @@
-# Welcome to the CoderBot wiki!
+# Welcome to the coderbot_lboro wiki!
 
 ## Description
-CoderBot is a Linux-based, Raspberry PI-powered educational robot.
 
-The robot is a simple three wheel vehicle (two wheels drive plus a free caster on the back) and uses the integrated Raspberry camera module as a sensor.
+Project Aim: A fun, interactive and educational robot for use in schools and open days
 
-The bot can be controlled by any computer or tablet via a web-based application exposed by the bot via the wi-fi dongle adapter.
- 
-CoderBot can be used in two different ways:
-* as a remotely operated "drone": it is possible to pilot it remotely, while the camera stream is (slowly) sent to the controlling browser.
-* as a programmable "robot": it is possible to write programs using a [scratch](http://scratch.mit.edu/)-like language ([blockly](https://developers.google.com/blockly/), extended with custom blocks) 
+The system is a two wheel mobile robot that can draw lines on the ground using a pen. It's controlled using a Raspberry Pi using the coderbot framework. This means that anyone can write programs for the robot using [Blockly](https://code.google.com/p/blockly/) on a remote device (e.g. a laptop, tablet or desktop). 
 
-The bot:
-![](https://googledrive.com/host/0B0WH-R3RUJc9Tjd0M1Vfb3FPNWM/chassis_plexi_1) 
-
-The UI:
-Remote control
-![](https://googledrive.com/host/0B0WH-R3RUJc9Tjd0M1Vfb3FPNWM/photo1.jpg)
-Programming
-![](https://googledrive.com/host/0B0WH-R3RUJc9Tjd0M1Vfb3FPNWM/photo2.jpg)
-
-## Guides
-[Setting up Raspberry PI](Setting-up-Raspberry-PI)
-
-[Setting up CoderBot software](Setting-up-CoderBot)
+With this system kids and students can learn to code by making the robot draw pictures, follow lines and faces or other robots. 
