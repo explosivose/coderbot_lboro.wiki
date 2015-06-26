@@ -11,8 +11,8 @@
 
 #### In more detail…
 1. The move forward Blockly puzzle piece is translated to get_motion().move(dist=1.5) in python. 
-1. The Flask-based webserver calls handle_program_exec() in main.py which gets the code from the client and instantiates a new python program using that code (using the classes defined in program.py)
-1. In our example, getmotion().move(dist=1.5) in program.py eventually results in PWM output on the GPIO pins. 
+1. The Flask-based webserver calls `handle_program_exec()` in [`main.py`](https://github.com/explosivose/coderbot_lboro/blob/master/main.py#L176) which gets the code from the client and instantiates a new python program using that code (using the classes defined in [`program.py`](https://github.com/explosivose/coderbot_lboro/blob/master/program.py))
+1. In our example, `getmotion().move(dist=1.5)` in `program.py` eventually results in PWM output on the GPIO pins. 
 
 # Coderbot Usage
 This section explains how to start Coderbot and what the required software packages do.
