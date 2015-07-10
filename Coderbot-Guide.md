@@ -87,7 +87,7 @@ The `Blockly.Msg` variables above are initialised in `bot_en.js` or `en.js`. The
       return 'get_bot().servo3(' + CODERBOT_ARM_ANGLE_RAISED + ')\n';
     };
 
-In the code translation for `ciderbot_armRaise` there is reference to `CODERBOT_ARM_ANGLE_RAISED` which is a variable whose value is set in the [`config_params.html`](https://github.com/explosivose/coderbot_lboro/blob/master/templates/config_params.html) webpage template. At runtime the template values are replaced with config values which are stored in [`coderbot.cfg`](https://github.com/explosivose/coderbot_lboro/blob/master/coderbot.cfg). So any new variable you wish to add to a custom block and store in coderbot.cfg needs to be added in these files also. 
+In the code translation for `coderbot_armRaise` there is reference to `CODERBOT_ARM_ANGLE_RAISED` which is a variable whose value is set in the [`config_params.html`](https://github.com/explosivose/coderbot_lboro/blob/master/templates/config_params.html) webpage template. At runtime the template values are replaced with config values which are stored in [`coderbot.cfg`](https://github.com/explosivose/coderbot_lboro/blob/master/coderbot.cfg). So any new variable you wish to add to a custom block and store in coderbot.cfg needs to be added in these files also. 
 
 ### Adding a custom block to Blockly 
 The layout of the library of blocks is defined in a number of XML files like [`coderbot_std.xml`](https://github.com/explosivose/coderbot_lboro/blob/master/templates/blocks_std.xml). Each XML file corresponds to a different 'coderbot runlevel' which basically restricts the library of blocks displayed based on a setting in `coderbot.cfg`. The arm raise and lower blocks feature in all of these XML files. 
