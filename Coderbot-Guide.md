@@ -23,6 +23,8 @@ Installing from scratch is covered [here](http://www.coderbot.org/en/how_to_buil
 ### SD Card Images
 [26/06/2015 (16GB)](https://drive.google.com/file/d/0B8iQpVkKzFuycHRHbnlrRkFtOVU/view?usp=sharing)
 
+[10/07/2015 (8GB)](https://drive.google.com/file/d/0B9OJGOPr1cO9WHo0aTcwZmhqcG8/view?usp=sharing)
+
 ## Starting Coderbot manually
 To start coderbot I recommend starting a new screen (run `screen bash`) and running `sudo ~/coderbot/init.py`. If for some reason coderbot can’t start then the reason should be reported in the terminal. If coderbot is running successfully it should say “have a nice day ;)”.
 
