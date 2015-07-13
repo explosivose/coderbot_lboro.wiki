@@ -13,7 +13,7 @@ The variables that get stored in `coderbot.cfg` can be identified in config.html
 
 The label tags provide a text label for the input field for the user to read. Note that name between `{% trans %}` tags are replaced by Flask-Babel as a localised string (i.e. a natural language translation). (see **page pending** for more information)
 
-The point at which all the forms data is written to coderbot.cfg is when the Save button is pressed.
+The point at which all the forms data is written to `coderbot.cfg` is when the Save button is pressed.
 
     <div class="ui-block-b"><button type="submit" id="b_config_save" data-rel="close" class="ui-btn ui-shadow ui-corner-all ui-btn-a ui-mini">{% trans %}Save{% endtrans %}</button></div>
 
