@@ -1,7 +1,7 @@
 A number of parameters that configure the coderbot are stored in [`coderbot.cfg`](https://github.com/explosivose/coderbot_lboro/blob/master/coderbot.cfg). This file is generated from the data in an HTML form in [`config.html`](https://github.com/explosivose/coderbot_lboro/blob/master/templates/config.html) and therefore should not be edited manually (because the changes will be overridden). 
 
 
-### [`config.html`](https://github.com/explosivose/coderbot_lboro/blob/master/coderbot.cfg) (clientside)
+### Clientside ([`config.html`](https://github.com/explosivose/coderbot_lboro/blob/master/coderbot.cfg))
 The variables that get stored in coderbot.cfg can be identified in config.html as `<input>` elements inside the `<form>` that have the property `name=""` where the name is the variable name stored in coderbot.cfg. Example:
 
     <form class="config" id="f_config">
