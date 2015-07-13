@@ -3,8 +3,13 @@ To start coderbot I recommend starting a new screen (run `screen bash`) and runn
 
 ## Coderbot Service (Daemon)
 
-**currently broken** 
+A service or daemon is a program that runs in the background and often starts when the system boots.
 
-A service or daemon is a program that runs in the background and often starts when the system boots. When we're happy that our system can run reliably this is how it will start itself when the robot is switched on. The coderbot daemon will not print errors in the terminal but some information is logged in `./logs/`.
+The script that starts the daemon on boot is located at `/etc/init.d/coderbot` and a copy of this script is in the repository at `./scripts/coderbot`. You may need to run the following commands as root (`sudo`).
 
-The script that starts the daemon on boot is located at `/etc/init.d/coderbot` and a copy of this script is in the repository at `./scripts/coderbot`.  Search online for how to manage/start/stop daemon services.
+To enable the daemon use `update-rc.d coderbot defaults`. 
+
+To disable the daemon use `update-rc.d coderbot remove`.
+
+To start/stop/check status of daemon use `service coderbot start` (replace start with stop or status).
+
