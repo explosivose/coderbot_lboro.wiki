@@ -6,7 +6,7 @@ This document outlines what happens when a user opens the control page and uses 
 1. Flask-Babel (the python webserver) prepares the template `control.html` by replacing any `{%` `%}` tagged elements with valid HTML. This includes config data and natural language translations. 
 1. The page is sent to the client web browser and rendered on their screen (including the button with the id `id="b_forward"`). 
 1. JavaScript code is tied to elements in the page `$(document).on("pagecreate",'#page-control', function(event) {}` as defined in [`control.js`](https://github.com/explosivose/coderbot_lboro/blob/master/static/js/control.js)
-1. For the button with `id="b_forward"` (and with a browser on a touch-capable device) the following JavaScript code events are attached when the page loads: 
+1. For the button with `id="b_forward"` (and with a browser on a touch-capable device) the following JavaScript code events are attached to the button when the page loads: 
 
 		$('#b_forward')
 	  	.on("touchstart", function (){bot.move(CODERBOT_CTRL_FW_SPEED,CODERBOT_CTRL_FW_ELAPSE);})
