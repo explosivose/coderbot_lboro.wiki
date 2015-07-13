@@ -18,16 +18,7 @@ This document outlines what happens when a user opens the control page and uses 
 
 2. The object bot is of type Coderbot whose definition is found in [`coderbot.js`](https://github.com/explosivose/coderbot_lboro/blob/master/static/js/coderbot.js). The function `bot.move`, the one called on "touchstart", actually translates to `CoderBot.prototype.move = function(speed, amount) {...}` which refers to `this.command()`, or `CoderBot.prototype.command = function(cmd, param1, param2) {...}`.
 
-3. In the `command()` function definition, the line `$.ajax({url: this.url, data: data, async: true, type: "GET"});` executes a python function on the server in [`main.py`](https://github.com/explosivose/coderbot_lboro/blob/master/main.py). The function that handles this kind of request is called `handle_bot()`. Recall that the parameters send with this request were move, speed and elapse. 
-
-    
-    def handle_bot():
-        cmd = request.args.get('cmd')
-        param1 = request.args.get('param1')
-        param2 = request.args.get('param2')
-
-        if cmd == "move":
-            bot.move(speed=int(param1), elapse=float(param2))
+3. In the `command()` function definition, the line `$.ajax({url: this.url, data: data, async: true, type: "GET"});` executes a python function on the server in [`main.py`](https://github.com/explosivose/coderbot_lboro/blob/master/main.py). The function that handles this kind of request is called `handle_bot()`. Recall that the cmd parameter sent was 'move'.  
 
 4. `handle_bot()` results in execution of `bot.move(speed=int(param1), elapse=float(param2))`. Note that when the server was started via `run_server()` in `main.py` the object `bot` was initialized. 
 
