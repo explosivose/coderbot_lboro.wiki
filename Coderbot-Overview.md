@@ -3,8 +3,8 @@
 [Coderbot](http://www.coderbot.org/) is a framework for building programs that can access Raspberry Pi peripherals using [Blockly](https://code.google.com/p/blockly/). Blockly is a web-based visual programming language and Coderbot provides a ([Flask](http://flask.pocoo.org/)-based) web server for creating Blockly programs remotely in your web browser and executing them on the Pi. 
 
 #### Step by step example
-1. Coderbot has started on a private LAN and is accessed on 10.0.0.10:8080
-1. A user can load 10.0.0.10:8080 in their web browser provided they are connected to the same private LAN
+1. Coderbot has started on a private LAN and is accessed on 10.0.0.1:8080
+1. A user can load 10.0.0.1:8080 in their web browser provided they are connected to the same private LAN
 1. On the Coderbot website the user make a program in Blockly and presses Run
   1. Blockly code is translated to Python, send to the Pi, and finally executed.
   1. The user can preview the translated Python code by clicking Show
