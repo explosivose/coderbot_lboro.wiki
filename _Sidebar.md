@@ -5,6 +5,7 @@
 * [Network Configurations](https://github.com/explosivose/coderbot_lboro/wiki/Coderbot-Network-Configurations)
 * [Camera & Streaming](https://github.com/explosivose/coderbot_lboro/wiki/Coderbot-Camera-&-Streaming)
 * [Blockly](https://github.com/explosivose/coderbot_lboro/wiki/Blockly)
+* [Preferences & config](https://github.com/explosivose/coderbot_lboro/wiki/Preferences-&-coderbot.cfg)
 
 # Other useful pages
 * [Switch between AP and ethernet](https://github.com/explosivose/coderbot_lboro/wiki/Switching-Between-Hotspot-and-Wired-Internet)
