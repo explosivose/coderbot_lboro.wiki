@@ -8,7 +8,7 @@ Note that a custom block has two important javascript components to it: the bloc
 
 ### Example
 
-In this example we look at all how coderbot custom blocks are implemented.
+In this example we look at how coderbot custom blocks are implemented.
 
 This first statement is the block definition in JavaScript and includes block formatting information, labels, and other things that are covered in the [Blockly documentation](https://developers.google.com/blockly/custom-blocks/defining-blocks). 
 
