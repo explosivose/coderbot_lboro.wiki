@@ -6,6 +6,7 @@
 * [Camera & Streaming](https://github.com/explosivose/coderbot_lboro/wiki/Coderbot-Camera-&-Streaming)
 * [Blockly](https://github.com/explosivose/coderbot_lboro/wiki/Blockly)
 * [Preferences & config](https://github.com/explosivose/coderbot_lboro/wiki/Preferences-&-coderbot.cfg)
+* [Move Forward: use case example](https://github.com/explosivose/coderbot_lboro/wiki/Move-Forward:-Use-case-example)
 
 # Other useful pages
 * [Switch between AP and ethernet](https://github.com/explosivose/coderbot_lboro/wiki/Switching-Between-Hotspot-and-Wired-Internet)
