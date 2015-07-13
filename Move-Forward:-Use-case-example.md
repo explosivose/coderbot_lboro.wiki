@@ -16,7 +16,7 @@ This document outlines what happens when a user opens the control page and uses 
 
 1. The `"touchstart"` event is fired and the anonymous function above is triggered. The function executes `bot.move()` referring to an object called `bot` which is initialized at the top of the file [`control.js`](https://github.com/explosivose/coderbot_lboro/blob/master/static/js/control.js#L1). 
 
-2. The object bot is of type Coderbot whose definition is found in [`coderbot.js`](https://github.com/explosivose/coderbot_lboro/blob/master/static/js/coderbot.js). The function `bot.move`, the one called on "touchstart", actually translates to `CoderBot.prototype.move = function(speed, amount) {...}` which refers to `this.command()`, or `CoderBot.prototype.command = function(cmd, param1, param2) {...}`.
+2. The object bot is of type Coderbot whose definition is found in [`coderbot.js`](https://github.com/explosivose/coderbot_lboro/blob/master/static/js/coderbot.js). The function `bot.move`, the one executed on the `"touchstart"` event, actually translates to `CoderBot.prototype.move = function(speed, amount) {...}` which refers to `this.command()`, or `CoderBot.prototype.command = function(cmd, param1, param2) {...}`.
 
 3. In the `command()` function definition, the line `$.ajax({url: this.url, data: data, async: true, type: "GET"});` executes a python function on the server in [`main.py`](https://github.com/explosivose/coderbot_lboro/blob/master/main.py). The function that handles this kind of request is called `handle_bot()`. Recall that the cmd parameter sent was 'move'.  
 
