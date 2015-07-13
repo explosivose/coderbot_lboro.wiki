@@ -1,7 +1,7 @@
 A number of parameters that configure the coderbot are stored in [`coderbot.cfg`](https://github.com/explosivose/coderbot_lboro/blob/master/coderbot.cfg). This file is generated from the data in an HTML form in [`config.html`](https://github.com/explosivose/coderbot_lboro/blob/master/templates/config.html) and therefore should not be edited manually (because the changes will be overridden). 
 
 
-## [`config.html`](https://github.com/explosivose/coderbot_lboro/blob/master/coderbot.cfg)
+### [`config.html`](https://github.com/explosivose/coderbot_lboro/blob/master/coderbot.cfg) (clientside)
 The variables that get stored in coderbot.cfg can be identified in config.html as `<input>` elements inside the `<form>` that have the property `name=""` where the name is the variable name stored in coderbot.cfg. Example:
 
     <form class="config" id="f_config">
@@ -28,6 +28,8 @@ In `control.js` (sidenote I think this JavaScript belongs in a new file called c
                 return false;
 	});
 
+### Serverside
+
 This function serializes the form (converts the form data to text) and sends it back to the Flask server in [`main.py`](https://github.com/explosivose/coderbot_lboro/blob/master/main.py). 
 
     @app.route("/config", methods=["POST"])
@@ -36,4 +38,4 @@ This function serializes the form (converts the form data to text) and sends it 
         app.bot_config = Config.get()
         return "ok";
 
-This remote function call passes parameters in a different way to ordinary function calls via the `request` object. The function `handle_config()` finally writes the form to coderbot.cfg using code from Config.py. 
+This remote function call passes parameters in a different way to ordinary function calls via the `request` object. The function `handle_config()` finally writes the form to coderbot.cfg using code from [config.py](https://github.com/explosivose/coderbot_lboro/blob/master/config.py). 
