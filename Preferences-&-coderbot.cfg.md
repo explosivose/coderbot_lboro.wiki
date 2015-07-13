@@ -2,7 +2,7 @@ A number of parameters that configure the coderbot are stored in [`coderbot.cfg`
 
 
 ### Clientside ([`config.html`](https://github.com/explosivose/coderbot_lboro/blob/master/coderbot.cfg))
-The variables that get stored in coderbot.cfg can be identified in config.html as `<input>` elements inside the `<form>` that have the property `name=""` where the name is the variable name stored in coderbot.cfg. Example:
+The variables that get stored in `coderbot.cfg` can be identified in config.html as `<input>` elements inside the `<form>` that have the property `name=""` where the name is the variable name stored in coderbot.cfg. Example:
 
     <form class="config" id="f_config">
         <...>
