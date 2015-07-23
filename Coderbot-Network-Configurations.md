@@ -8,7 +8,7 @@ By default coderbot should look for the network defined in `/etc/network/interfa
 
 #####Setting Pi Number
 Setting Pi number:
-execute `sudo python wifi.py updatecfg X` ,  where X is the number to set the robot as, e.g for 7, hotspot ssid will change to Lboro Coderbot 7 and the client ip will change to 192.168.0.107
+execute `sudo python wifi.py updatecfg XX` ,  where XX is the number to set the robot as, e.g for 07, hotspot ssid will change to Lboro Coderbot 07 and the client ip will change to 192.168.0.107 (must be 2 digits)
 
 #####extra commands
 `sudo python wifi.py updatecfg ap ssid psk` will update the hostapd.conf accordingly
