@@ -56,6 +56,7 @@ The layout of the library of blocks is defined in a number of XML files like [`c
 2 - Copy The Javascript Block code and the Javascript and python Generator Stub onto the end of `static/js/blockly.js`
 
 3 - Edit the var code to call a python function. get_bot() returns coderbot.py, get_cam() return camera.py etc...
+Note that the function in the python version does not have a semi-colon at the end
 
 4 - Add the new function in the corresponding python file
 
