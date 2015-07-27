@@ -48,3 +48,15 @@ In the code translation for `coderbot_armRaise` there is reference to `CODERBOT_
 
 ### Adding a custom block to Blockly 
 The layout of the library of blocks is defined in a number of XML files like [`coderbot_std.xml`](https://github.com/explosivose/coderbot_lboro/blob/master/templates/blocks_std.xml). Each XML file corresponds to a different 'coderbot runlevel' which basically restricts the library of blocks displayed based on a setting in `coderbot.cfg`. The arm raise and lower blocks feature in all of these XML files. 
+
+#### Step by Step Example
+
+1 - Make block using the [Block Factory](https://developers.google.com/blockly/custom-blocks/block-factory).
+
+2 - Copy The Javascript Block code and the Javascript and python Generator Stub onto the end of `static/js/blockly.js`
+
+3 - Edit the var code to call a python function. get_bot() returns coderbot.py, get_cam() return camera.py etc...
+
+4 - Add the new function in the corresponding python file
+
+5 - Add Block to the Blocks_X.xml run level files, where X is currently adv,basic,basic_move and std. (We plan on changing these run levels)
