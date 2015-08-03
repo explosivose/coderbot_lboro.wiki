@@ -13,6 +13,6 @@ The arm servo should be connected to **GPIO pin 9** (pin 21)
 
 ### LEDs
 
-The LEDs plug into GPIO pins 21,20 and 16, and the ground into pin 34
+The LEDs plug into GPIO pins 21 ,20 and 16 into R ,G and B. The ground goes into pin 34
 
 ![Raspi pinout](http://www.raspberry-pi-geek.com/var/rpi/storage/images/media/images/raspib-gpio/12356-1-eng-US/RasPiB-GPIO_lightbox.png)
