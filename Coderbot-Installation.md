@@ -6,6 +6,10 @@ These are steps needed by the changes specific to lboro coderbot
 
 replace `/etc/network/interfaces` with `coderbot_lboro/scripts/etc/network/interfaces_hub`
 
+copy `coderbot_lboro/scripts/etc/network/interfaces_cli` to `/etc/network/interfaces_cli`
+
+copy `coderbot_lboro/scripts/etc/init.d/coderbot` to '/etc/init.d/coderbot`
+
 replace `/etc/rc.local` with `coderbot_lboro/scripts/etc/rc.local`
 
 ### SD Card Images
